@@ -1,17 +1,40 @@
-# profil_app
+# Aplikasi Profil Flutter
 
-A new Flutter project.
+## Deskripsi
 
-## Getting Started
+Aplikasi ini merupakan tugas pemrograman mobile yang dibuat menggunakan Flutter.
+Aplikasi menampilkan halaman profil sederhana yang berisi foto, nama, dan NIM.
 
-This project is a starting point for a Flutter application.
+## Fitur
 
-A few resources to get you started if this is your first Flutter project:
+* Menampilkan foto profil dari aset lokal
+* Menampilkan nama
+* Menampilkan NIM
+* Tampilan sederhana menggunakan widget Flutter (Text, Image, Column)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Screenshot Output
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+<img width="1920" height="1020" alt="Screenshot 2026-03-30 172827" src="https://github.com/user-attachments/assets/5d95c3ea-bb2e-4881-b749-328a7c70994b" />
+
+
+## Cara Menjalankan
+
+1. Clone repository ini
+2. Jalankan perintah berikut:
+
+   ```
+   flutter pub get
+   flutter run
+   ```
+3. Pilih device (emulator / Chrome / HP)
+
+## Struktur Project
+
+* `lib/main.dart` → kode utama aplikasi
+* `assets/images/` → folder gambar lokal
+* `pubspec.yaml` → konfigurasi aset
+
+## Teknologi
+
+* Flutter
+* Dart
